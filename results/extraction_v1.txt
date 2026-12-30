@@ -1,0 +1,20 @@
+--- 01_greenleaf_junior_python.txt ---
+title='Junior Python Developer - Greenleaf Logistics' company='Greenleaf Logistics' level='junior' remote='hybrid' must_have=['Python', 'SQL', 'Git'] nice_to_have=['Docker', 'REST APIs', 'experience with'] salary='' deadline='31 January'
+--- 02_lumen_data_analyst.txt ---
+title='Data Analyst - Lumen Retail' company='Lumen Retail' level='junior' remote='remote' must_have=['SQL', 'Excel', 'Power BI', 'Python or R'] nice_to_have=['statistics', 'A/B testing'] salary='3,800 - 4,300 EUR per month' deadline=None
+--- 03_cobalt_senior_backend.txt ---
+title='Senior Backend Engineer' company='Cobalt Finance' level='senior' remote='on-site' must_have=['at least 6 years of experience as a backend developer', 'knowledge of Java or Go', 'experience with microservices', 'experience with running microservices on Kubernetes', 'experience with security in financial systems'] nice_to_have=['mentoring junior developers'] salary=None deadline=None
+--- 04_bluepeak_ml_engineer.txt ---
+title='Machine Learning Engineer' company='Bluepeak Energy' level='mid' remote='hybrid' must_have=['Python', 'pandas', 'scikit-learn', 'model deployment'] nice_to_have=['PyTorch', 'time series'] salary=None deadline='10 February'
+--- 05_harbor_it_support.txt ---
+title='IT Support Technician' company='Harbor Health Clinic' level='unknown' remote='on-site' must_have=['knowledge of Windows', 'basic networking', 'good customer service'] nice_to_have=['degree'] salary='unknown' deadline='unknown'
+--- 06_pixelforge_junior_web.txt ---
+title='Junior Web Developer' company='Pixelforge Studios' level='junior' remote='remote' must_have=['HTML', 'CSS', 'JavaScript', 'React'] nice_to_have=['Figma', 'portfolio of own projects'] salary='3 000 euro per month' deadline='not specified'
+--- 07_atlas_ai_chatbot.txt ---
+title='AI Chatbot Developer' company='Atlas Learning' level='mid' remote='remote' must_have=['Python', 'experience with LLM APIs', 'prompt engineering'] nice_to_have=['RAG', 'FastAPI'] salary=None deadline=None
+--- 08_orbit_python_junior_es.txt ---
+title='Desarrollador/a Python Junior' company='Orbit Games' level='junior' remote='hybrid' must_have=['Python', 'SQL', 'Git', 'inglés'] nice_to_have=['experiencia con APIs'] salary=None deadline='20 de enero'
+--- 09_solace_tech_ninja.txt ---
+title='Tech Ninja Wanted!' company='Solace Care' level='unknown' remote='unknown' must_have=['passionate tech rockstar', 'love solving problems', 'energy', 'great attitude', 'love of technology'] nice_to_have=['systems', 'website', 'data'] salary='unknown' deadline='unknown'
+--- 10_riverbank_bi_developer.txt ---
+title='Business Intelligence Developer' company='Riverbank Insurance' level='mid' remote='on-site' must_have=['SQL', 'data modelling', 'ETL', 'Power BI'] nice_to_have=['Python', 'Azure'] salary='not specified' deadline='15 February'
